@@ -75,7 +75,7 @@ img {
             rgba(0,0,0,0.5),
             rgba(0,0,0,0.5)
         ),
-        url("images/hero-guitar.jpg");
+        url("images/guitar1.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
