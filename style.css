@@ -1,4 +1,4 @@
-:root {
+ :root {
     --walnut: #4a3428;
     --oak: #b48a5a;
     --cream: #f7f3ed;
@@ -61,6 +61,7 @@ img {
 
 .nav-links a {
     color: white;
+    font-family: "IM Fell English SC", Georgia, serif;
     transition: 0.3s;
 }
 
